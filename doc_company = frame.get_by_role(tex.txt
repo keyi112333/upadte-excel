@@ -1,0 +1,6 @@
+    doc_company = frame.get_by_role("textbox", name="Document Company")
+    doc_company.fill(str(company).strip(), timeout=timeout)
+    doc_company.press("Enter", timeout=timeout)
+    desc = frame.get_by_role("textbox", name="说明")
+    desc.fill(str(description).strip(), timeout=timeout)
+    desc.press("Enter", timeout=timeout)
